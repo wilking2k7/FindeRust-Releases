@@ -4,6 +4,14 @@ Este proyecto sigue **Versionado Semántico (SemVer: `MAYOR.MENOR.PARCHE`)** y e
 
 ---
 
+## [0.8.0] — 2026-12-30
+### Añadido
+- **Verificador y descargador propio de actualizaciones (`UpdateManager`):** detecta nuevas versiones desde `wilking2k7/FindeRust-Releases` al iniciar y de forma manual (*FindeRust → Buscar actualizaciones…* o *Configuración → Sistema y Logs*), descargando el instalador `.pkg` directamente con barra de progreso sin ir a GitHub.
+- **Asistente de permisos en el primer inicio (`OnboardingWindowController`):** guía al usuario la primera vez que abre FindeRust para conceder *Acceso total al disco* y elegir si desea usarlo en lugar de Finder.
+- **Bitácora de cambios oculta con atajo secreto `⌃⌘B`:** la opción de bitácora permanece oculta para usuarios normales; al presionar **Control + Command + B** se muestra/abre y al volver a presionar se cierra y oculta.
+
+---
+
 ## [0.7.5] — 2026-12-29
 ### Añadido
 - **Selector de icono de la aplicación (6 iconos incluidos)** en *Configuración (`⌘,`) → Apariencia → Icono de la aplicación (Dock)*: **Clásico** (por defecto), **Liquid Glass**, **Friendly Split**, **Metallic Rust**, **Fluent Aqua** y **Terminal**, con cambio en vivo en el Dock y guardado persistente.
