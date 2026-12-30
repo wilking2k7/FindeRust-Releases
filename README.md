@@ -2,12 +2,12 @@
 
 **FindeRust** es un explorador de archivos nativo de alto rendimiento para **macOS (Apple Silicon)** creado por **Wilkin J.M**, combinando la velocidad y productividad del **Explorador de Windows / WinRust** con la integración nativa de **macOS Finder** (motor en Rust + interfaz nativa Swift/AppKit, sin Electron).
 
-## Descargar última versión (`v0.8.0`)
+## Descargar última versión (`v0.9.2`)
 
 Ve a [**GitHub Releases**](https://github.com/wilking2k7/FindeRust-Releases/releases/latest) y elige tu instalador preferido:
 
-- **`FindeRust-0.8.0.dmg`** — Imagen de disco clásica (arrastrar `FindeRust.app` a `Applications`).
-- **`FindeRust-0.8.0.pkg`** — Instalador guiado nativo de macOS (instala en `/Applications` y registra el icono automáticamente).
+- **`FindeRust-0.9.2.dmg`** — Imagen de disco clásica (arrastrar `FindeRust.app` a `Applications`).
+- **`FindeRust-0.9.2.pkg`** — Instalador guiado nativo de macOS (instala en `/Applications` y registra el icono automáticamente).
 
 ## Requisitos
 - **macOS 13.0 o superior** (Apple Silicon `arm64`).

@@ -4,6 +4,29 @@ Este proyecto sigue **Versionado Semántico (SemVer: `MAYOR.MENOR.PARCHE`)** y e
 
 ---
 
+## [0.9.2] — 2026-12-30
+### Corregido
+- **Vista Rápida (Espacio) en archivos de la nube (OneDrive / Google Drive / iCloud) sin bloqueos:** al presionar **Espacio** sobre un archivo que aún está *En la nube* (`SF_DATALESS`), FindeRust ya nunca bloquea el hilo principal esperando a QuickLook; ahora muestra una ventana flotante no bloqueante (*Descargando desde la nube…* con botón **Cancelar**), descarga el archivo en segundo plano y abre automáticamente la Vista Rápida al terminar.
+- **Protección contra congelamiento al navegar con flechas o mantener Espacio:** se ignoran repeticiones de tecla al mantener presionada la barra espaciadora y se evita enviar archivos *solo en la nube* a `QLPreviewPanel` al mover la selección.
+
+---
+
+## [0.9.1] — 2026-12-30
+### Mejorado
+- **Buscador Global y Calculadora (`QuickSearchWindowController` + `search.rs`):**
+  - El motor en Rust ahora omite `~/Library`, `DerivedData`, `node_modules`, `.venv`, etc. al buscar desde el directorio de usuario (`~`), reduciendo el tiempo de búsqueda a milisegundos y priorizando coincidencias exactas y por prefijo.
+  - Añadido selector de alcance (**Todo mi usuario (`~`)** vs **Carpeta actual**), indicador de carga con tiempo de respuesta en `ms`, tarjeta de ejemplos rápidos al abrir (`factura`, `text:palabra`, calculadora) y navegación completa por teclado (`↑`/`↓`, `Enter`, `Esc`).
+
+---
+
+## [0.9.0] — 2026-12-30
+### Añadido
+- **Guía interactiva asistida con desenfoque Spotlight (`GuidedTourOverlayView`):** recorrido guiado paso a paso (9 pasos) que aplica desenfoque nativo de macOS sobre la ventana dejando iluminada y enfocada cada zona real de FindeRust (Pestañas, Barra de ruta estilo Windows, Acciones rápidas y Cortar opaco, Buscador, Herramientas Pro/Doble Panel/WizTree, Barra lateral con Nubes y Árbol de carpetas, Lista ultrarrápida con Filtros y Panel de detalles).
+- **Accesos rápidos al tour:** se inicia automáticamente la primera vez (o justo después del asistente de permisos) y puede repetirse en cualquier momento desde **Ayuda → Guía interactiva de FindeRust… (`⌘?`)**, **FindeRust → Guía interactiva…**, el icono de la barra de menú o **Configuración → Sistema y Logs**.
+- **Navegación por teclado en la guía:** soporta `→` / `Enter` / `Espacio` para avanzar, `←` para retroceder y `Esc` para salir.
+
+---
+
 ## [0.8.0] — 2026-12-30
 ### Añadido
 - **Verificador y descargador propio de actualizaciones (`UpdateManager`):** detecta nuevas versiones desde `wilking2k7/FindeRust-Releases` al iniciar y de forma manual (*FindeRust → Buscar actualizaciones…* o *Configuración → Sistema y Logs*), descargando el instalador `.pkg` directamente con barra de progreso sin ir a GitHub.
